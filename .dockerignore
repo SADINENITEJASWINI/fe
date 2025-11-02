@@ -1,0 +1,12 @@
+node_modules
+dist
+/.git
+/.gitignore
+# keep package-lock.json so Docker can use deterministic installs
+npm-debug.log
+Dockerfile
+.dockerignore
+*.md
+*.log
+venv
+__pycache__
